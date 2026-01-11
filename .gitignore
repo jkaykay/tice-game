@@ -1,0 +1,17 @@
+# Compiled classes
+*.class
+
+# Ant build folders
+build/
+dist/
+bin/
+
+# Archive files
+*.jar
+*.war
+
+# NetBeans Specific
+nbproject/
+nbbuild/
+dist/
+manifest.mf
